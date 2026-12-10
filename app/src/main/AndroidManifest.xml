@@ -8,6 +8,7 @@
     <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
 
     <application
+        <uses-sdk android:minSdkVersion="28" android:targetSdkVersion="35" />
         android:allowBackup="true"
         android:label="DualSense TV Pad"
         android:supportsRtl="true"
@@ -25,6 +26,6 @@
         </activity>
     </application>
 
-</manifest>
+</manifest> 
 
 
